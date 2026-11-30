@@ -407,7 +407,8 @@ ul.did b{font-weight:600;color:var(--text)}
 /* OnlineSilver */
 .shop{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .prod{border-radius:10px;border:1px solid var(--line);padding:8px;text-align:center;background:var(--card-2)}
-.prod .gem{aspect-ratio:1;border-radius:8px;margin-bottom:6px;background:radial-gradient(circle at 35% 30%,#fff,#c9ced6 30%,#8e96a3 60%,#5d6573);position:relative;overflow:hidden}
+.prod .gem{aspect-ratio:1;border-radius:8px;margin-bottom:6px;background:radial-gradient(circle at 50% 40%,#2c3646,#161c26 75%);position:relative;overflow:hidden}
+.prod .gem svg{display:block;width:100%;height:100%;padding:8%;filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))}
 .prod .gem::after{content:"";position:absolute;inset:-50%;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.7) 50%,transparent 60%);animation:shine 3.5s ease-in-out infinite}
 @keyframes shine{from{transform:translateX(-60%)}to{transform:translateX(60%)}}
 .prod small{display:block;color:var(--muted);font-size:10.5px}
@@ -1248,9 +1249,9 @@ dialog.viewer .vbody{overflow:auto;-webkit-overflow-scrolling:touch;overscroll-b
           <div class="screen"><div class="chrome"><i></i><i></i><i></i><span>online silver · collection</span></div>
             <div class="body">
               <div class="shop">
-                <div class="prod"><div class="gem"></div><small>Anklet</small><b>₹2,490</b></div>
-                <div class="prod"><div class="gem" style="border-radius:50%"></div><small>Ring</small><b>₹1,190</b></div>
-                <div class="prod"><div class="gem"></div><small>Chain</small><b>₹3,990</b></div>
+                <div class="prod"><div class="gem"><svg viewBox="0 0 100 100"><defs><linearGradient id="svA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#b8bfc9"/><stop offset=".65" stop-color="#f1f3f6"/><stop offset="1" stop-color="#737b88"/></linearGradient></defs><path d="M15 30A35 42 0 0 0 85 30" fill="none" stroke="url(#svA)" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="0 6"/><g stroke="#aab2bd" stroke-width="1.2" fill="url(#svA)"><line x1="17.1" y1="44.4" x2="17.1" y2="50.4"/><circle cx="17.1" cy="53.9" r="3.6"/><line x1="29.9" y1="64.4" x2="29.9" y2="70.4"/><circle cx="29.9" cy="73.9" r="3.6"/><line x1="50" y1="72" x2="50" y2="78"/><circle cx="50" cy="81.5" r="3.6"/><line x1="70.1" y1="64.4" x2="70.1" y2="70.4"/><circle cx="70.1" cy="73.9" r="3.6"/><line x1="82.9" y1="44.4" x2="82.9" y2="50.4"/><circle cx="82.9" cy="53.9" r="3.6"/></g></svg></div><small>Anklet</small><b>₹2,490</b></div>
+                <div class="prod"><div class="gem"><svg viewBox="0 0 100 100"><defs><linearGradient id="svR" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#b8bfc9"/><stop offset=".65" stop-color="#f1f3f6"/><stop offset="1" stop-color="#737b88"/></linearGradient><linearGradient id="svS" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#cfe6f7"/><stop offset="1" stop-color="#8fb4d4"/></linearGradient></defs><ellipse cx="50" cy="62" rx="27" ry="21" fill="none" stroke="url(#svR)" stroke-width="7"/><path d="M42 42h16l-3 -4h-10z" fill="url(#svR)"/><path d="M50 20l10 10-10 11-10-11z" fill="url(#svS)" stroke="#e9eef4" stroke-width="1"/><path d="M40 30h20M50 20v21" stroke="#fff" stroke-width=".6" opacity=".7"/></svg></div><small>Ring</small><b>₹1,190</b></div>
+                <div class="prod"><div class="gem"><svg viewBox="0 0 100 100"><defs><linearGradient id="svC" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#b8bfc9"/><stop offset=".65" stop-color="#f1f3f6"/><stop offset="1" stop-color="#737b88"/></linearGradient></defs><path d="M12 14Q50 92 88 14" fill="none" stroke="url(#svC)" stroke-width="3" stroke-dasharray="4 1.6" stroke-linecap="round"/><circle cx="50" cy="55.5" r="2.8" fill="none" stroke="url(#svC)" stroke-width="1.6"/><path d="M50 58c9 8 9 18 0 24-9-6-9-16 0-24z" fill="url(#svC)" stroke="#d9dee5" stroke-width=".8"/><circle cx="50" cy="70" r="3.2" fill="#cfe6f7" stroke="#fff" stroke-width=".8"/></svg></div><small>Chain</small><b>₹3,990</b></div>
               </div>
               <div class="cartbar"><span>2 items in cart</span><span>Checkout →</span></div>
             </div></div>
